@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@plugin "daisyui";
+.common-style {
+  @apply bg-purple-200 cursor-pointer text-[18px] font-semibold px-4 py-1 mt-10;
+}
